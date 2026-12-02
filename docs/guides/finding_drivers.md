@@ -21,6 +21,7 @@ You can list the available drivers by running `dbc search`:
 <!-- dbc-output: search -->
 ```console
 $ dbc search
+athena               An ADBC driver for Amazon Athena
 bigquery             An ADBC driver for Google BigQuery developed by the ADBC Driver Foundry
 chdb                 An embedded ADBC driver powered by ClickHouse
 clickhouse           An ADBC driver for ClickHouse developed by ClickHouse, Inc.
@@ -90,6 +91,12 @@ You can use the `--verbose` flag to show detailed information about each driver,
 <!-- dbc-output: search --verbose -->
 ```console
 $ dbc search --verbose
+• athena
+   Title: ADBC Driver Foundry Driver for Amazon Athena
+   Description: An ADBC driver for Amazon Athena
+   License: Apache-2.0
+   Available Versions:
+    ╰── 0.1.1
 • bigquery
    Title: ADBC Driver Foundry Driver for Google BigQuery
    Description: An ADBC driver for Google BigQuery developed by the ADBC Driver Foundry
